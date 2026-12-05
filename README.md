@@ -77,33 +77,27 @@ In this experiment:
 5. Observe and record the output voltage.
 6. Plot the graph between load resistance and output voltage.
 
-## CIRCUIT DIAGRAMS
+##CIRCUIT DIAGRAM
+## LINE REGULATION CIRCUIT
 
-### LINE REGULATION CIRCUIT
+<img width="1599" height="761" alt="image" src="https://github.com/user-attachments/assets/834bc35f-ba3c-42db-813c-741052f39373" />
 
-<img width="1130" height="720" alt="Line_Reg_Circuit" src="https://github.com/user-attachments/assets/6226cb77-cded-4633-af72-35590e86ec09" />
+## LOAD REGULATION CIRCUIT
 
-### LOAD REGULATION CIRCUIT
+<img width="1600" height="859" alt="image" src="https://github.com/user-attachments/assets/3ea8a274-4807-471f-8143-6cd33f06b963" />
 
-<img width="1090" height="724" alt="Load_Reg_Circuit" src="https://github.com/user-attachments/assets/a4e451ac-5aef-4282-a17a-471cae04ef68" />
 
 ## SIMULATION USING PROTEUS
 
 ### LINE REGULATION SIMULATION
 
-<img width="1097" height="721" alt="Line_Reg_1" src="https://github.com/user-attachments/assets/85581d2c-6fe4-4966-8874-eb351ef01804" />
-
-
-
-<img width="1111" height="708" alt="Line_Reg_2" src="https://github.com/user-attachments/assets/c413ca53-6d1d-4b68-8980-1b274342daba" />
+<img width="1130" height="720" alt="Line_Reg_Circuit" src="https://github.com/user-attachments/assets/6226cb77-cded-4633-af72-35590e86ec09" />
 
 ### LOAD REGULATION SIMULATION
 
-<img width="1091" height="727" alt="Load_Reg_1" src="https://github.com/user-attachments/assets/f55e4864-a9e0-4d86-9f29-5206bd91a0c4" />
+<img width="1090" height="724" alt="Load_Reg_Circuit" src="https://github.com/user-attachments/assets/a4e451ac-5aef-4282-a17a-471cae04ef68" />
 
 
-
-<img width="1103" height="698" alt="Load_Reg_2" src="https://github.com/user-attachments/assets/f63fbeb0-2883-4295-81bc-df2633ee15ea" />
 
 ## TABULATION
 
